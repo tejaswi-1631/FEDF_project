@@ -1,0 +1,5 @@
+{
+  "name": "FoodBuddy: AI Diet Planner",
+  "description": "An AI-powered web application to analyze dietary habits, detect nutrient deficiencies, and generate personalized meal plans, with a focus on children and adolescents.",
+  "requestFramePermissions": []
+}
